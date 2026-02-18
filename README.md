@@ -1,7 +1,5 @@
 # Aerosols, Climate, and Guardrail Approach
 
-This repository accompanies a PhD-level project on:
-
 **"Aerosols and the Rate of Climate Change: Implications for Tipping Point Avoidance and Adaptation Opportunities"**
 
 ---
